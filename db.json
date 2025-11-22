@@ -1,0 +1,669 @@
+{
+  "products": [
+    {
+      "id": "1",
+      "name": "pNametest-1",
+      "sku": "P1001",
+      "category": "Stationary",
+      "subCategory": "sub categ 1",
+      "minQty": "60",
+      "maxQty": 200,
+      "qtyOnHand": "200",
+      "avgDailySales": 40,
+      "leadTime": "2",
+      "unitPrice": 230,
+      "supplier": "Supplier 1"
+    },
+    {
+      "id": "2",
+      "name": "pNametest-2",
+      "sku": "P1001",
+      "category": "categ2",
+      "subCategory": "sub categ 1",
+      "minQty": 20,
+      "maxQty": 200,
+      "qtyOnHand": "190",
+      "avgDailySales": 40,
+      "leadTime": "4",
+      "unitPrice": 230,
+      "supplier": "Supplier 1"
+    },
+    {
+      "id": "3",
+      "name": "pNametest-3",
+      "sku": "P1001",
+      "category": "categ1",
+      "subCategory": "sub categ 1",
+      "minQty": 20,
+      "maxQty": 200,
+      "qtyOnHand": 90,
+      "avgDailySales": 40,
+      "leadTime": 5,
+      "unitPrice": 230,
+      "supplier": "Supplier 1"
+    },
+    {
+      "id": "4",
+      "name": "pNametest-4",
+      "sku": "P1001",
+      "category": "categ1",
+      "subCategory": "sub categ 1",
+      "minQty": 20,
+      "maxQty": 200,
+      "qtyOnHand": 90,
+      "avgDailySales": 40,
+      "leadTime": 5,
+      "unitPrice": 230,
+      "supplier": "Supplier 1"
+    },
+    {
+      "id": "c2e9",
+      "name": "pNametest-123",
+      "sku": "P1023",
+      "category": "categ2",
+      "subCategory": "",
+      "minQty": "50",
+      "maxQty": "100",
+      "qtyOnHand": "60",
+      "avgDailySales": "10",
+      "leadTime": "3",
+      "unitPrice": "120",
+      "supplier": "Supplier test-123"
+    },
+    {
+      "id": "c5d4",
+      "name": "YuCompass",
+      "sku": "P1024",
+      "category": "categ3",
+      "subCategory": "",
+      "minQty": "20",
+      "maxQty": "120",
+      "qtyOnHand": "4",
+      "avgDailySales": "5",
+      "leadTime": "2",
+      "unitPrice": "50",
+      "supplier": "SupplierLogo"
+    },
+    {
+      "id": "5e4c",
+      "name": "Powerbank",
+      "sku": "POW1002",
+      "category": "categ2",
+      "subCategory": "",
+      "minQty": "50",
+      "maxQty": "200",
+      "qtyOnHand": "30",
+      "avgDailySales": "20",
+      "leadTime": "6",
+      "unitPrice": "150",
+      "supplier": "Supplier Elec 1"
+    },
+    {
+      "id": "3892",
+      "name": "AirClips",
+      "sku": "AIR1005",
+      "category": "categ1",
+      "subCategory": "",
+      "minQty": "50",
+      "maxQty": "400",
+      "qtyOnHand": "40",
+      "avgDailySales": "10",
+      "leadTime": "6",
+      "unitPrice": "500",
+      "supplier": "ElecSupp2"
+    },
+    {
+      "id": "afb7",
+      "name": "Milk",
+      "sku": "DIA1003",
+      "category": "Diary",
+      "subCategory": "Milk",
+      "minQty": "20",
+      "maxQty": "50",
+      "qtyOnHand": "30",
+      "avgDailySales": "10",
+      "leadTime": "1",
+      "unitPrice": "28",
+      "supplier": "Milkman"
+    },
+    {
+      "id": "2b04",
+      "name": "Relish Chicken",
+      "sku": "MCHI2004",
+      "category": "Meat",
+      "subCategory": "Chicken",
+      "minQty": "20",
+      "maxQty": "100",
+      "qtyOnHand": "50",
+      "avgDailySales": "15",
+      "leadTime": "2",
+      "unitPrice": "137",
+      "supplier": "Relish Company"
+    }
+  ],
+  "categories": [
+    {
+      "id": "56f1",
+      "name": "Diary",
+      "description": "Under this category we can add diary and diary sub products"
+    },
+    {
+      "id": "d659",
+      "name": "Meat",
+      "description": "All meat products can be added under this category"
+    },
+    {
+      "id": "871c",
+      "name": "Stationary",
+      "description": "All Stationary items can be added under this category"
+    }
+  ],
+  "subCategories": [
+    {
+      "id": "240c",
+      "parentCategoryId": "56f1",
+      "parentCategoryName": "Diary",
+      "name": "Milk",
+      "description": "You can add all variety of milk under this subcategory"
+    },
+    {
+      "id": "2d17",
+      "parentCategoryId": "d659",
+      "parentCategoryName": "Meat",
+      "name": "Chicken",
+      "description": "Products from different suppliers can be added here"
+    },
+    {
+      "id": "2ab0",
+      "parentCategoryId": "d659",
+      "parentCategoryName": "Meat",
+      "name": "Mutton",
+      "description": "Sub category to enclose mutton produtcs"
+    }
+  ],
+  "replenishments": [
+    {
+      "id": "9d89",
+      "itemsToRestock": 6,
+      "highUrgency": 2,
+      "totalRestockQty": 970,
+      "estimatedCost": 1256200,
+      "alerts": [
+        {
+          "id": "1",
+          "name": "pNametest-1",
+          "sku": "P1001",
+          "currentQty": 90,
+          "threshold": 220,
+          "restockQty": 110,
+          "cost": 25300,
+          "urgency": "Medium"
+        },
+        {
+          "id": "2",
+          "name": "pNametest-2",
+          "sku": "P1001",
+          "currentQty": 90,
+          "threshold": 180,
+          "restockQty": 110,
+          "cost": 25300,
+          "urgency": "Medium"
+        },
+        {
+          "id": "3",
+          "name": "pNametest-3",
+          "sku": "P1001",
+          "currentQty": 90,
+          "threshold": 220,
+          "restockQty": 110,
+          "cost": 25300,
+          "urgency": "Medium"
+        },
+        {
+          "id": "4",
+          "name": "pNametest-4",
+          "sku": "P1001",
+          "currentQty": 90,
+          "threshold": 220,
+          "restockQty": 110,
+          "cost": 25300,
+          "urgency": "Medium"
+        },
+        {
+          "id": "5e4c",
+          "name": "Powerbank",
+          "sku": "POW1002",
+          "currentQty": "30",
+          "threshold": "50120",
+          "restockQty": 170,
+          "cost": 255000,
+          "urgency": "High"
+        },
+        {
+          "id": "3892",
+          "name": "AirClips",
+          "sku": "AIR1005",
+          "currentQty": "40",
+          "threshold": "5060",
+          "restockQty": 360,
+          "cost": 900000,
+          "urgency": "High"
+        }
+      ]
+    },
+    {
+      "id": "b546",
+      "itemsToRestock": 6,
+      "highUrgency": 2,
+      "totalRestockQty": 970,
+      "estimatedCost": 1256200,
+      "alerts": [
+        {
+          "id": "1",
+          "name": "pNametest-1",
+          "sku": "P1001",
+          "currentQty": 90,
+          "threshold": 220,
+          "restockQty": 110,
+          "cost": 25300,
+          "urgency": "Medium"
+        },
+        {
+          "id": "2",
+          "name": "pNametest-2",
+          "sku": "P1001",
+          "currentQty": 90,
+          "threshold": 180,
+          "restockQty": 110,
+          "cost": 25300,
+          "urgency": "Medium"
+        },
+        {
+          "id": "3",
+          "name": "pNametest-3",
+          "sku": "P1001",
+          "currentQty": 90,
+          "threshold": 220,
+          "restockQty": 110,
+          "cost": 25300,
+          "urgency": "Medium"
+        },
+        {
+          "id": "4",
+          "name": "pNametest-4",
+          "sku": "P1001",
+          "currentQty": 90,
+          "threshold": 220,
+          "restockQty": 110,
+          "cost": 25300,
+          "urgency": "Medium"
+        },
+        {
+          "id": "5e4c",
+          "name": "Powerbank",
+          "sku": "POW1002",
+          "currentQty": "30",
+          "threshold": "50120",
+          "restockQty": 170,
+          "cost": 255000,
+          "urgency": "High"
+        },
+        {
+          "id": "3892",
+          "name": "AirClips",
+          "sku": "AIR1005",
+          "currentQty": "40",
+          "threshold": "5060",
+          "restockQty": 360,
+          "cost": 900000,
+          "urgency": "High"
+        }
+      ]
+    },
+    {
+      "id": "1f53",
+      "itemsToRestock": 6,
+      "highUrgency": 2,
+      "totalRestockQty": 970,
+      "estimatedCost": 1256200,
+      "alerts": [
+        {
+          "id": "1",
+          "name": "pNametest-1",
+          "sku": "P1001",
+          "currentQty": 90,
+          "threshold": 220,
+          "restockQty": 110,
+          "cost": 25300,
+          "urgency": "Medium"
+        },
+        {
+          "id": "2",
+          "name": "pNametest-2",
+          "sku": "P1001",
+          "currentQty": 90,
+          "threshold": 180,
+          "restockQty": 110,
+          "cost": 25300,
+          "urgency": "Medium"
+        },
+        {
+          "id": "3",
+          "name": "pNametest-3",
+          "sku": "P1001",
+          "currentQty": 90,
+          "threshold": 220,
+          "restockQty": 110,
+          "cost": 25300,
+          "urgency": "Medium"
+        },
+        {
+          "id": "4",
+          "name": "pNametest-4",
+          "sku": "P1001",
+          "currentQty": 90,
+          "threshold": 220,
+          "restockQty": 110,
+          "cost": 25300,
+          "urgency": "Medium"
+        },
+        {
+          "id": "5e4c",
+          "name": "Powerbank",
+          "sku": "POW1002",
+          "currentQty": "30",
+          "threshold": "50120",
+          "restockQty": 170,
+          "cost": 255000,
+          "urgency": "High"
+        },
+        {
+          "id": "3892",
+          "name": "AirClips",
+          "sku": "AIR1005",
+          "currentQty": "40",
+          "threshold": "5060",
+          "restockQty": 360,
+          "cost": 900000,
+          "urgency": "High"
+        }
+      ]
+    },
+    {
+      "id": "f95e",
+      "itemsToRestock": 6,
+      "highUrgency": 2,
+      "totalRestockQty": 970,
+      "estimatedCost": 1256200,
+      "alerts": [
+        {
+          "id": "1",
+          "name": "pNametest-1",
+          "sku": "P1001",
+          "currentQty": 90,
+          "threshold": 220,
+          "restockQty": 110,
+          "cost": 25300,
+          "urgency": "Medium"
+        },
+        {
+          "id": "2",
+          "name": "pNametest-2",
+          "sku": "P1001",
+          "currentQty": 90,
+          "threshold": 180,
+          "restockQty": 110,
+          "cost": 25300,
+          "urgency": "Medium"
+        },
+        {
+          "id": "3",
+          "name": "pNametest-3",
+          "sku": "P1001",
+          "currentQty": 90,
+          "threshold": 220,
+          "restockQty": 110,
+          "cost": 25300,
+          "urgency": "Medium"
+        },
+        {
+          "id": "4",
+          "name": "pNametest-4",
+          "sku": "P1001",
+          "currentQty": 90,
+          "threshold": 220,
+          "restockQty": 110,
+          "cost": 25300,
+          "urgency": "Medium"
+        },
+        {
+          "id": "5e4c",
+          "name": "Powerbank",
+          "sku": "POW1002",
+          "currentQty": "30",
+          "threshold": "50120",
+          "restockQty": 170,
+          "cost": 255000,
+          "urgency": "High"
+        },
+        {
+          "id": "3892",
+          "name": "AirClips",
+          "sku": "AIR1005",
+          "currentQty": "40",
+          "threshold": "5060",
+          "restockQty": 360,
+          "cost": 900000,
+          "urgency": "High"
+        }
+      ]
+    },
+    {
+      "id": "745e",
+      "itemsToRestock": 6,
+      "highUrgency": 2,
+      "totalRestockQty": 970,
+      "estimatedCost": 1256200,
+      "alerts": [
+        {
+          "id": "1",
+          "name": "pNametest-1",
+          "sku": "P1001",
+          "currentQty": 90,
+          "threshold": 220,
+          "restockQty": 110,
+          "cost": 25300,
+          "urgency": "Medium"
+        },
+        {
+          "id": "2",
+          "name": "pNametest-2",
+          "sku": "P1001",
+          "currentQty": 90,
+          "threshold": 180,
+          "restockQty": 110,
+          "cost": 25300,
+          "urgency": "Medium"
+        },
+        {
+          "id": "3",
+          "name": "pNametest-3",
+          "sku": "P1001",
+          "currentQty": 90,
+          "threshold": 220,
+          "restockQty": 110,
+          "cost": 25300,
+          "urgency": "Medium"
+        },
+        {
+          "id": "4",
+          "name": "pNametest-4",
+          "sku": "P1001",
+          "currentQty": 90,
+          "threshold": 220,
+          "restockQty": 110,
+          "cost": 25300,
+          "urgency": "Medium"
+        },
+        {
+          "id": "5e4c",
+          "name": "Powerbank",
+          "sku": "POW1002",
+          "currentQty": "30",
+          "threshold": "50120",
+          "restockQty": 170,
+          "cost": 255000,
+          "urgency": "High"
+        },
+        {
+          "id": "3892",
+          "name": "AirClips",
+          "sku": "AIR1005",
+          "currentQty": "40",
+          "threshold": "5060",
+          "restockQty": 360,
+          "cost": 900000,
+          "urgency": "High"
+        }
+      ]
+    },
+    {
+      "id": "1335",
+      "itemsToRestock": 6,
+      "highUrgency": 2,
+      "totalRestockQty": 970,
+      "estimatedCost": 1256200,
+      "alerts": [
+        {
+          "id": "1",
+          "name": "pNametest-1",
+          "sku": "P1001",
+          "currentQty": 90,
+          "threshold": 220,
+          "restockQty": 110,
+          "cost": 25300,
+          "urgency": "Medium"
+        },
+        {
+          "id": "2",
+          "name": "pNametest-2",
+          "sku": "P1001",
+          "currentQty": 90,
+          "threshold": 180,
+          "restockQty": 110,
+          "cost": 25300,
+          "urgency": "Medium"
+        },
+        {
+          "id": "3",
+          "name": "pNametest-3",
+          "sku": "P1001",
+          "currentQty": 90,
+          "threshold": 220,
+          "restockQty": 110,
+          "cost": 25300,
+          "urgency": "Medium"
+        },
+        {
+          "id": "4",
+          "name": "pNametest-4",
+          "sku": "P1001",
+          "currentQty": 90,
+          "threshold": 220,
+          "restockQty": 110,
+          "cost": 25300,
+          "urgency": "Medium"
+        },
+        {
+          "id": "5e4c",
+          "name": "Powerbank",
+          "sku": "POW1002",
+          "currentQty": "30",
+          "threshold": "50120",
+          "restockQty": 170,
+          "cost": 255000,
+          "urgency": "High"
+        },
+        {
+          "id": "3892",
+          "name": "AirClips",
+          "sku": "AIR1005",
+          "currentQty": "40",
+          "threshold": "5060",
+          "restockQty": 360,
+          "cost": 900000,
+          "urgency": "High"
+        }
+      ]
+    },
+    {
+      "id": "6345",
+      "itemsToRestock": 6,
+      "highUrgency": 2,
+      "totalRestockQty": 970,
+      "estimatedCost": 1256200,
+      "alerts": [
+        {
+          "id": "1",
+          "name": "pNametest-1",
+          "sku": "P1001",
+          "currentQty": 90,
+          "threshold": 220,
+          "restockQty": 110,
+          "cost": 25300,
+          "urgency": "Medium"
+        },
+        {
+          "id": "2",
+          "name": "pNametest-2",
+          "sku": "P1001",
+          "currentQty": 90,
+          "threshold": 180,
+          "restockQty": 110,
+          "cost": 25300,
+          "urgency": "Medium"
+        },
+        {
+          "id": "3",
+          "name": "pNametest-3",
+          "sku": "P1001",
+          "currentQty": 90,
+          "threshold": 220,
+          "restockQty": 110,
+          "cost": 25300,
+          "urgency": "Medium"
+        },
+        {
+          "id": "4",
+          "name": "pNametest-4",
+          "sku": "P1001",
+          "currentQty": 90,
+          "threshold": 220,
+          "restockQty": 110,
+          "cost": 25300,
+          "urgency": "Medium"
+        },
+        {
+          "id": "5e4c",
+          "name": "Powerbank",
+          "sku": "POW1002",
+          "currentQty": "30",
+          "threshold": "50120",
+          "restockQty": 170,
+          "cost": 255000,
+          "urgency": "High"
+        },
+        {
+          "id": "3892",
+          "name": "AirClips",
+          "sku": "AIR1005",
+          "currentQty": "40",
+          "threshold": "5060",
+          "restockQty": 360,
+          "cost": 900000,
+          "urgency": "High"
+        }
+      ]
+    }
+  ]
+}
